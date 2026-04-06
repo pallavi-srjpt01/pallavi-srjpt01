@@ -1,5 +1,4 @@
-md
-💫 Hi 👋, I'm Pallavi Singh.
+💫 Hi 👋, I'm Pallavi Singh Rajput.
 
 A Software Development Engineer || Aspiring Full Stack Web Developer
 
